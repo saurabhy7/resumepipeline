@@ -1,0 +1,36 @@
+{
+  "google_drive": {
+    "credentials_file": "credentials.json",
+    "token_file": "token.json",
+    "scopes": ["https://www.googleapis.com/auth/drive.readonly"],
+    "sync_folders": [
+      {
+        "name": "Naukri Resumes",
+        "folder_id": "your_naukri_folder_id_here",
+        "description": "Resumes from Naukri job portal"
+      },
+      {
+        "name": "Direct Applications",
+        "folder_id": "your_direct_folder_id_here",
+        "description": "Direct resume submissions"
+      },
+      {
+        "name": "LinkedIn Resumes",
+        "folder_id": "your_linkedin_folder_id_here",
+        "description": "Resumes from LinkedIn connections"
+      }
+    ],
+    "sync_settings": {
+      "download_path": "resumes/",
+      "file_extensions": [".pdf", ".docx"],
+      "check_interval_hours": 6,
+      "overwrite_existing": false,
+      "create_subfolders": false
+    },
+    "authentication": {
+      "client_id": "your_google_client_id_here",
+      "client_secret": "your_google_client_secret_here",
+      "redirect_uri": "urn:ietf:wg:oauth:2.0:oob"
+    }
+  }
+}
